@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 David Rabkin
+# SPDX-License-Identifier: 0BSD
+#
+# Skips URLs built from shell variables.
+exclude = ['\$']

@@ -15,6 +15,7 @@
 :url-goredo: http://www.goredo.stargrave.org/INSTALL.html
 :url-hadolint: https://hadolint.github.io/hadolint/
 :url-hoc: https://hitsofcode.com/view/github/rdavid/gento?branch=master
+:url-lychee: https://lychee.cli.rs/
 :url-install: https://github.com/rdavid/gento/blob/master/app/install
 :url-license: https://github.com/rdavid/gento/blob/master/LICENSES/0BSD.txt
 :url-ocp: https://www.redhat.com/en/technologies/cloud-computing/openshift
@@ -137,6 +138,7 @@ Run `redo` to lint the project.
 It applies the following linters to the source files:
 {url-actionlint}[`actionlint`],
 {url-hadolint}[`hadolint`],
+{url-lychee}[`lychee`],
 {url-reuse}[`reuse`],
 {url-shellcheck}[`shellcheck`],
 {url-shfmt}[`shfmt`],

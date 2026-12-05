@@ -32,6 +32,12 @@ for f in ./*.do ./app/* ./cfg/*.sh; do
 	cmd_runif mksh -n "$f"
 done
 cmd_runif hadolint ./Containerfile
+cmd_runif lychee \
+	--no-progress \
+	./.github/pages/*.html \
+	./app/* \
+	./Containerfile \
+	./README.adoc
 cmd_runif reuse lint
 cmd_runif shellcheck \
 	./*.do \

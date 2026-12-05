@@ -26,6 +26,7 @@
 :url-shellbase: https://rdavid.github.io/shellbase/
 :url-shellcheck: https://www.shellcheck.net/
 :url-shfmt: https://github.com/mvdan/sh
+:url-tombi: https://tombi-toml.github.io/tombi/
 :url-test: https://github.com/rdavid/gento/actions/workflows/test.yml
 :url-typos: https://github.com/crate-ci/typos
 :url-vale: https://vale.sh
@@ -139,6 +140,7 @@ It applies the following linters to the source files:
 {url-reuse}[`reuse`],
 {url-shellcheck}[`shellcheck`],
 {url-shfmt}[`shfmt`],
+{url-tombi}[`tombi`],
 {url-typos}[`typos`],
 {url-vale}[`vale`],
 {url-yamllint}[`yamllint`],

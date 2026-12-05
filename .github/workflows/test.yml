@@ -36,6 +36,7 @@ jobs:
             reuse \
             shellcheck \
             shfmt \
+            tombi \
             typos-cli \
             vale \
             yamllint

@@ -20,6 +20,7 @@ redo-ifchange \
 	./app/* \
 	./cfg/* \
 	./Containerfile \
+	./*.toml \
 	./README.adoc
 readonly \
 	BASE_APP_VERSION=0.9.20261206 \
@@ -40,6 +41,8 @@ cmd_runif shfmt --diff \
 	./*.do \
 	./app/* \
 	./cfg/*.sh
+cmd_runif tombi format --check
+cmd_runif tombi lint
 cmd_runif typos
 cmd_runif vale sync
 cmd_runif vale ./README.adoc

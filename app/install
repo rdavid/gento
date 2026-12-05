@@ -4,12 +4,12 @@
 # SPDX-License-Identifier: 0BSD
 #
 # Uses the shellbase Unix shell framework:
-#  https://github.com/rdavid/shellbase/
+#  https://rdavid.github.io/shellbase/
 #
 # Local variables are used and some variables appear unused:
 #  shellcheck disable=SC2034,SC3043
 readonly \
-	BASE_APP_VERSION=0.9.20261112 \
+	BASE_APP_VERSION=0.9.20261206 \
 	DST=/usr/local/bin \
 	GOR=0.9.20260404 \
 	PKG="\

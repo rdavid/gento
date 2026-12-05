@@ -22,7 +22,7 @@ redo-ifchange \
 	./Containerfile \
 	./README.adoc
 readonly \
-	BASE_APP_VERSION=0.9.20261028 \
+	BASE_APP_VERSION=0.9.20261206 \
 	BASE_MIN_VERSION=0.9.20260707
 . base.sh
 cmd_runif actionlint
@@ -36,7 +36,7 @@ cmd_runif shellcheck \
 	./*.do \
 	./app/* \
 	./cfg/*.sh
-cmd_runif shfmt -d \
+cmd_runif shfmt --diff \
 	./*.do \
 	./app/* \
 	./cfg/*.sh

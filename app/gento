@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: 0BSD
 #
 # Uses the shellbase Unix shell framework:
-#  https://github.com/rdavid/shellbase
+#  https://rdavid.github.io/shellbase/
 #
 # Local variables are used, sourced files are not followed, and some
 # variables appear unused:
@@ -24,7 +24,7 @@ BASE_APP_USAGE="$(
 }
 readonly \
 	BASE_APP_USAGE \
-	BASE_APP_VERSION=0.9.20261028 \
+	BASE_APP_VERSION=0.9.20261206 \
 	BASE_MIN_VERSION=0.9.20240909
 . base.sh
 
@@ -275,7 +275,7 @@ images_versions_ns() {
 			once=true \
 			versions=none
 		while IFS= read -r image; do
-			nametag="$(printf %s "$image" | awk --field-separator / '{print $NF}')"
+			nametag="$(printf %s "$image" | awk -F / '{print $NF}')"
 			[ "$nametag" = "$image" ] && {
 				loge Unable to extract a name from image "$image".
 				if [ $once = true ]; then
@@ -286,7 +286,7 @@ images_versions_ns() {
 				fi
 				continue
 			}
-			name="$(printf %s "$nametag" | awk --field-separator : '{print $1}')"
+			name="$(printf %s "$nametag" | awk -F : '{print $1}')"
 			[ "$name" = "$nametag" ] && {
 				logw Unable to extract a tag from image "$image".
 				if [ $once = true ]; then
@@ -363,7 +363,8 @@ node_version() {
 }
 
 # Lists node manufacturers and product names, e.g.:
-#  Supermicro:SYS-1019P-XXXXX:hostname1:1 day 1 hour%Dell Inc.:PowerEdge R750:hostname2:2 days 2 hours
+#  Supermicro:SYS-1019P-XXXXX:hostname1:1 day 1 hour%
+#  Dell Inc.:PowerEdge R750:hostname2:2 days 2 hours
 nodes_versions() {
 	local once=true node nodes versions=none
 	nodes="$(

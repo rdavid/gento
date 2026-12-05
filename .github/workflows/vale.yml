@@ -15,13 +15,15 @@ name: vale
   workflow_dispatch:
 permissions:
   contents: read
-  pull-requests: write
-  checks: write
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
 jobs:
   vale:
+    permissions:
+      checks: write
+      contents: read
+      pull-requests: write
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

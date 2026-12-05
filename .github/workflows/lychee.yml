@@ -5,7 +5,15 @@ name: lychee
 'on':
   push:
     branches: [master]
+    paths: &paths
+      - .github/pages/**
+      - .github/workflows/lychee.yml
+      - app/**
+      - Containerfile
+      - lychee.toml
+      - README.adoc
   pull_request:
+    paths: *paths
   schedule:
     - cron: '0 6 * * 1'
   workflow_dispatch:

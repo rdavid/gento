@@ -12,8 +12,8 @@ name: pages
 permissions:
   contents: read
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
 defaults:
   run:
     shell: sh
@@ -47,6 +47,9 @@ jobs:
   deploy:
     needs: build
     if: github.event_name == 'push'
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     permissions:
       pages: write
       id-token: write

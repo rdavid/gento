@@ -18,13 +18,13 @@ BASE_APP_USAGE="$(
 		  gento settings-5gc.yml
 	EOM
 )" || {
-	local err=$?
+	ERR=$?
 	printf >&2 %s\\n "$BASE_APP_USAGE"
-	exit $err
+	exit $ERR
 }
 readonly \
 	BASE_APP_USAGE \
-	BASE_APP_VERSION=0.9.20261206 \
+	BASE_APP_VERSION=0.9.20261207 \
 	BASE_MIN_VERSION=0.9.20240909
 . base.sh
 

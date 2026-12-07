@@ -3,23 +3,8 @@ SPDX-FileCopyrightText: 2026 David Rabkin
 SPDX-License-Identifier: 0BSD
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <line x1="12" y1="12" x2="19.5" y2="12" stroke="#2b2b2b" stroke-width="2.2" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="15.75" y2="18.5" stroke="#2b2b2b" stroke-width="2.2" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="8.25" y2="18.5" stroke="#2b2b2b" stroke-width="2.2" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="4.5" y2="12" stroke="#2b2b2b" stroke-width="2.2" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="8.25" y2="5.5" stroke="#2b2b2b" stroke-width="2.2" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="15.75" y2="5.5" stroke="#2b2b2b" stroke-width="2.2" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="19.5" y2="12" stroke="#f0dfaf" stroke-width="1.1" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="15.75" y2="18.5" stroke="#f0dfaf" stroke-width="1.1" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="8.25" y2="18.5" stroke="#f0dfaf" stroke-width="1.1" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="4.5" y2="12" stroke="#f0dfaf" stroke-width="1.1" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="8.25" y2="5.5" stroke="#f0dfaf" stroke-width="1.1" stroke-linecap="round"/>
-  <line x1="12" y1="12" x2="15.75" y2="5.5" stroke="#f0dfaf" stroke-width="1.1" stroke-linecap="round"/>
-  <circle cx="19.5" cy="12" r="1.9" fill="#f0dfaf" stroke="#2b2b2b" stroke-width="1.2"/>
-  <circle cx="15.75" cy="18.5" r="1.9" fill="#f0dfaf" stroke="#2b2b2b" stroke-width="1.2"/>
-  <circle cx="8.25" cy="18.5" r="1.9" fill="#f0dfaf" stroke="#2b2b2b" stroke-width="1.2"/>
-  <circle cx="4.5" cy="12" r="1.9" fill="#f0dfaf" stroke="#2b2b2b" stroke-width="1.2"/>
-  <circle cx="8.25" cy="5.5" r="1.9" fill="#f0dfaf" stroke="#2b2b2b" stroke-width="1.2"/>
-  <circle cx="15.75" cy="5.5" r="1.9" fill="#f0dfaf" stroke="#2b2b2b" stroke-width="1.2"/>
-  <circle cx="12" cy="12" r="2.1" fill="#2b2b2b" stroke="#f0dfaf" stroke-width="1.4"/>
+  <g fill="#b7937b">
+    <path d="M6.3 11.6 7.6 5.8C8 3.9 9.4 3.3 10.6 4Q12 4.8 13.4 4C14.6 3.3 16 3.9 16.4 5.8L17.7 11.6Q12 13 6.3 11.6Z"/>
+    <path d="M6 12.9Q12 14.3 18 12.9L18.5 15.2C20 15.3 21.6 15.5 22.6 15.9 23.5 16.3 23.4 17.3 22.5 17.7 19.6 19.1 16 19.7 12 19.7 8 19.7 4.4 19.1 1.5 17.7 0.6 17.3 0.5 16.3 1.4 15.9 2.4 15.5 4 15.3 5.5 15.2Z"/>
+  </g>
 </svg>

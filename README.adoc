@@ -10,6 +10,7 @@
 :img-test: https://img.shields.io/github/actions/workflow/status/rdavid/gento/test.yml?branch=master&color=7f9f7f&label=test&labelColor=555555&logo=github&logoColor=dcdccc&style=flat
 :url-actionlint: https://rhysd.github.io/actionlint/
 :url-author: https://rdavid.github.io/
+:url-conform: https://github.com/siderolabs/conform
 :url-dci: https://github.com/redhat-cip/dci-openshift-app-agent
 :url-gento: https://github.com/rdavid/gento/blob/master/app/gento
 :url-goredo: http://www.goredo.stargrave.org/INSTALL.html
@@ -135,8 +136,9 @@ gento settings-cnf-name.yml
 The project uses Daniel J. Bernstein's build system, {url-redo}[`redo`].
 Sergey Matveev's {url-goredo}[`goredo`] implementation works as well.
 Run `redo` to lint the project.
-It applies the following linters to the source files:
+The project uses the following linters:
 {url-actionlint}[`actionlint`],
+{url-conform}[`conform`],
 {url-hadolint}[`hadolint`],
 {url-lychee}[`lychee`],
 {url-reuse}[`reuse`],

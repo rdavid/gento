@@ -5,8 +5,8 @@
 :img-hoc: https://hitsofcode.com/github/rdavid/gento?branch=master&label=hits%20of%20code
 :img-license: https://img.shields.io/github/license/rdavid/gento?color=94bff3&labelColor=555555&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRleHQgeD0iMTIiIHk9IjIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkY2RjY2MiPiYjMTY5OzwvdGV4dD48L3N2Zz4%3D&style=flat
 :img-ocp: https://img.shields.io/badge/openshift---?color=8cd0d3&labelColor=555555&logo=redhatopenshift&logoColor=dcdccc&style=flat
-:img-rh: https://img.shields.io/badge/red%20hat---?color=f0dfaf&labelColor=555555&logo=redhat&logoColor=dcdccc&style=flat
 :img-releases: https://img.shields.io/github/v/release/rdavid/gento?color=dfaf8f&label=%20&labelColor=555555&logo=semver&logoColor=dcdccc&style=flat
+:img-rh: https://img.shields.io/badge/red%20hat---?color=f0dfaf&labelColor=555555&logo=redhat&logoColor=dcdccc&style=flat
 :img-test: https://img.shields.io/github/actions/workflow/status/rdavid/gento/test.yml?branch=master&color=7f9f7f&label=test&labelColor=555555&logo=github&logoColor=dcdccc&style=flat
 :url-actionlint: https://rhysd.github.io/actionlint/
 :url-author: https://rdavid.github.io/
@@ -15,9 +15,9 @@
 :url-goredo: http://www.goredo.stargrave.org/INSTALL.html
 :url-hadolint: https://hadolint.github.io/hadolint/
 :url-hoc: https://hitsofcode.com/view/github/rdavid/gento?branch=master
-:url-lychee: https://lychee.cli.rs/
 :url-install: https://github.com/rdavid/gento/blob/master/app/install
 :url-license: https://github.com/rdavid/gento/blob/master/LICENSES/0BSD.txt
+:url-lychee: https://lychee.cli.rs/
 :url-ocp: https://www.redhat.com/en/technologies/cloud-computing/openshift
 :url-pages: https://rdavid.github.io/gento/
 :url-redo: https://cr.yp.to/redo.html
@@ -27,8 +27,8 @@
 :url-shellbase: https://rdavid.github.io/shellbase/
 :url-shellcheck: https://www.shellcheck.net/
 :url-shfmt: https://github.com/mvdan/sh
-:url-tombi: https://tombi-toml.github.io/tombi/
 :url-test: https://github.com/rdavid/gento/actions/workflows/test.yml
+:url-tombi: https://tombi-toml.github.io/tombi/
 :url-typos: https://github.com/crate-ci/typos
 :url-vale: https://vale.sh
 :url-yamllint: https://yamllint.readthedocs.io/

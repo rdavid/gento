@@ -172,8 +172,8 @@ create_component() {
 		dcictl \
 			--format json \
 			component-create \
-			--topic-id "$topic_id" \
 			--team-id "$team_id" \
+			--topic-id "$topic_id" \
 			--type pkg \
 			"$arg" >/dev/null ||
 			die "Failed to create $arg for topic_id=$topic_id and team_id=$team_id."
@@ -249,8 +249,8 @@ images_versions_ns() {
 	images="$(
 		set +o errexit
 		oc get pods \
-			--no-headers \
 			--namespace "$ns" \
+			--no-headers \
 			--output=custom-columns='DATA:spec.containers[*].image'
 	)" || {
 		logw Unable to extract an image from namespace "$ns": "$images"

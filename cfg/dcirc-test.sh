@@ -5,9 +5,9 @@
 # Declares the shell, since the file has no shebang:
 #  shellcheck shell=sh
 #
-# Provides test configurations for dci-openshift-app-agent. Source the file
-# into the shell before running dci-openshift-app-agent. Also export the
-# following variables:
+# Provides test configurations for dci-openshift-app-agent. Expects to be
+# sourced into the shell before the agent runs. Also requires the following
+# exported variables:
 #  export \
 #  	DCI_API_SECRET='' \
 #  	DCI_CLIENT_ID='' \

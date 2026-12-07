@@ -10,8 +10,8 @@
 # hands any further operands to it as positional parameters, so files after
 # the first would be silently skipped rather than checked.
 #
-# Declares the shell, since the file has no shebang. Variables appear unused
-# and base.sh is not followed:
+# Declares the shell, since the file has no shebang. Has variables that
+# appear unused and does not follow base.sh:
 #  shellcheck disable=SC1091,SC2034 shell=sh
 redo-ifchange \
 	./.github/*.yml \

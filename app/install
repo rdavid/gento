@@ -6,10 +6,10 @@
 # Uses the shellbase Unix shell framework:
 #  https://rdavid.github.io/shellbase/
 #
-# Local variables are used and some variables appear unused:
+# Uses local variables and has variables that appear unused:
 #  shellcheck disable=SC2034,SC3043
 readonly \
-	BASE_APP_VERSION=0.9.20261206 \
+	BASE_APP_VERSION=0.9.20261207 \
 	DST=/usr/local/bin \
 	GOR=0.9.20260404 \
 	PKG="\
@@ -42,9 +42,8 @@ main() {
 
 # Downloads an archive, extracts it, and installs a single file to the
 # destination.
-# The first parameter is a package name, the second is a URL for an archive,
-# and the remaining arguments specify the file path inside the archive to
-# extract and install.
+# Takes a package name, an archive URL, and tar arguments that specify the file
+# path inside the archive to extract and install.
 install_arc() {
 	local pkg="$1" url="$2"
 	shift 2
@@ -54,9 +53,9 @@ install_arc() {
 	log "$pkg" is installed or upgraded.
 }
 
-# Installs or updates required RHEL packages. dnf returns success even when
-# only one of the listed packages succeeds, so the loop upgrades them one by
-# one to surface every failure.
+# Installs or updates required RHEL packages. Handles them one by one to
+# surface every failure, since dnf returns success even when only one of the
+# listed packages succeeds.
 install_dnf() {
 	local out pkg
 	for pkg in $PKG; do
@@ -74,8 +73,7 @@ install_yq() {
 	log yq is installed or upgraded.
 }
 
-# Installs shellbase to the current shell session. Packages curl and tar are
-# required.
+# Installs shellbase to the current shell session. Requires curl and tar.
 shellbase() {
 	local err pkg
 	for pkg in curl tar; do
@@ -103,7 +101,7 @@ shellbase() {
 
 # Uses shellbase functions to validate the environment. Verifies that
 # XDG_RUNTIME_DIR exists and is accessible to dci-openshift-app-agent.
-# Sourced files are not followed and the A && B || C pattern is used:
+# Does not follow sourced files and uses the A && B || C pattern:
 #  shellcheck disable=SC1091,SC2015
 validate() {
 	local dir uid

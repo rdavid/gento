@@ -6,8 +6,8 @@
 # Uses the shellbase Unix shell framework:
 #  https://rdavid.github.io/shellbase/
 #
-# Local variables are used, sourced files are not followed, and some
-# variables appear unused:
+# Uses local variables, does not follow sourced files, and has variables that
+# appear unused:
 #  shellcheck disable=SC2039,SC3043,SC1091,SC2034
 BASE_APP_USAGE="$(
 	cat <<-EOM 2>&1
@@ -28,7 +28,7 @@ readonly \
 	BASE_MIN_VERSION=0.9.20240909
 . base.sh
 
-# The argument is a settings file. The expected name is settings-cnf-name.yml.
+# Runs the agent. Takes a settings file, expected as settings-cnf-name.yml.
 main() {
 	local charts com coms ifs image images node nodes tag tags
 	[ "$#" -ne 1 ] && die "$BASE_APP_USAGE"
@@ -339,8 +339,8 @@ is_cnf_running() {
 	done
 }
 
-# Gets the node hardware version by node name. xargs trims whitespace and
-# collapses repeated spaces.
+# Gets the node hardware version by node name. Trims whitespace and collapses
+# repeated spaces with xargs.
 node_version() {
 	[ -z "${1-}" ] && die Usage: node_version node-name.
 	local err=none hostnme manufac node="$1" out product puptime
@@ -392,8 +392,8 @@ nodes_versions() {
 		xargs
 }
 
-# Parses input parameters. The first argument may be either a path to a
-# settings file or, in legacy mode, a CNF name. Sets CFG and CNF from it.
+# Parses input parameters. Takes either a path to a settings file or, in legacy
+# mode, a CNF name. Sets CFG and CNF from it.
 parse_input() {
 	local str="$1"
 	if file_exists "$str"; then

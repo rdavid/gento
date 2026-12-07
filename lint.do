@@ -1,4 +1,3 @@
-# shellcheck shell=sh
 # vi: lbr noet sw=2 ts=2 tw=79 wrap
 # SPDX-FileCopyrightText: 2023-2026 David Rabkin
 # SPDX-License-Identifier: 0BSD
@@ -11,8 +10,9 @@
 # hands any further operands to it as positional parameters, so files after
 # the first would be silently skipped rather than checked.
 #
-# Variables appear unused and base.sh is not followed:
-#  shellcheck disable=SC2034,SC1091
+# Declares the shell, since the file has no shebang. Variables appear unused
+# and base.sh is not followed:
+#  shellcheck disable=SC1091,SC2034 shell=sh
 redo-ifchange \
 	./.github/*.yml \
 	./.github/workflows/*.yml \
@@ -23,7 +23,7 @@ redo-ifchange \
 	./*.toml \
 	./README.adoc
 readonly \
-	BASE_APP_VERSION=0.9.20261206 \
+	BASE_APP_VERSION=0.9.20261207 \
 	BASE_MIN_VERSION=0.9.20260707
 . base.sh
 cmd_runif actionlint

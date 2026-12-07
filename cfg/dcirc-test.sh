@@ -1,7 +1,9 @@
-# shellcheck shell=sh
 # vi: lbr noet sw=2 ts=2 tw=79 wrap
 # SPDX-FileCopyrightText: 2023-2026 David Rabkin
 # SPDX-License-Identifier: 0BSD
+#
+# Declares the shell, since the file has no shebang:
+#  shellcheck shell=sh
 #
 # Provides test configurations for dci-openshift-app-agent. Source the file
 # into the shell before running dci-openshift-app-agent. Also export the

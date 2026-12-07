@@ -5,7 +5,10 @@ name: pages
 'on':
   push:
     branches: [master]
-    paths: &paths [README.adoc, .github/pages/**]
+    paths: &paths
+      - .github/pages/**
+      - .github/workflows/pages.yml
+      - README.adoc
   pull_request:
     paths: *paths
   workflow_dispatch:
@@ -46,7 +49,9 @@ jobs:
           path: _site
   deploy:
     needs: build
-    if: github.event_name == 'push'
+    if: >-
+      github.event_name != 'pull_request' &&
+      github.ref == 'refs/heads/master'
     concurrency:
       group: pages
       cancel-in-progress: false

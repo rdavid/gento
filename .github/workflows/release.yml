@@ -17,8 +17,14 @@ jobs:
     timeout-minutes: 15
     steps:
       - run: |
+          case ${GITHUB_REF_NAME%%+*} in
+            *-*) pre=true ;;
+            *) pre=false ;;
+          esac
           gh release create "$GITHUB_REF_NAME" \
             --generate-notes \
-            --repo "$GITHUB_REPOSITORY"
+            --prerelease="$pre" \
+            --repo "$GITHUB_REPOSITORY" \
+            --verify-tag
         env:
           GH_TOKEN: ${{ github.token }}

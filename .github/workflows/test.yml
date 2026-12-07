@@ -30,8 +30,11 @@ jobs:
           persist-credentials: false
       - run: |
           brew install \
+            actionlint \
             asciidoctor \
+            hadolint \
             lychee \
+            mksh \
             rdavid/tap/goredo \
             rdavid/tap/shellbase \
             reuse \
@@ -40,5 +43,6 @@ jobs:
             tombi \
             typos-cli \
             vale \
-            yamllint
+            yamllint \
+            zizmor
           redo -xx

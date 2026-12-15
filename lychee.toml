@@ -3,3 +3,6 @@
 #
 # Skips URLs built from shell variables.
 exclude = ['\$']
+
+# Accepts rate-limited responses, since the host is up but throttling.
+accept = ["200..=299", "429"]

@@ -94,7 +94,10 @@ Run it as `root`:
 REL=0.9.20260404
 SRC=https://github.com/rdavid/gento/archive/refs/tags/v$REL.tar.gz
 sudo su -c eval -c "$(
-  curl --location --silent $SRC |
+  curl \
+    --location \
+    --silent \
+    $SRC |
     tar \
       --extract \
       --gzip \
@@ -111,7 +114,10 @@ Writing there requires administrative privileges, so prefix `tar` with
 ----
 REL=0.9.20260404
 SRC=https://github.com/rdavid/gento/archive/refs/tags/v$REL.tar.gz
-curl --location --silent $SRC |
+curl \
+  --location \
+  --silent \
+  $SRC |
   sudo tar \
     --directory /usr/local/bin \
     --extract \

@@ -9,6 +9,9 @@ name: release
       - 'v[0-9]+.[0-9]+.[0-9]+-*'
       - 'v[0-9]+.[0-9]+.[0-9]+\+*'
 permissions: {}
+defaults:
+  run:
+    shell: sh
 jobs:
   release:
     permissions:

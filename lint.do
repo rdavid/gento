@@ -14,6 +14,7 @@
 # appear unused and does not follow base.sh:
 #  shellcheck disable=SC1091,SC2034 shell=sh
 redo-ifchange \
+	./.conform.yaml \
 	./.github/*.yml \
 	./.github/workflows/*.yml \
 	./*.do \
@@ -23,7 +24,7 @@ redo-ifchange \
 	./*.toml \
 	./README.adoc
 readonly \
-	BASE_APP_VERSION=0.9.20261207 \
+	BASE_APP_VERSION=0.9.20261216 \
 	BASE_MIN_VERSION=0.9.20260707
 . base.sh
 cmd_runif actionlint
@@ -53,6 +54,7 @@ cmd_runif typos
 cmd_runif vale sync
 cmd_runif vale ./README.adoc
 cmd_runif yamllint \
+	./.conform.yaml \
 	./.github/*.yml \
 	./.github/workflows/*.yml \
 	./cfg/*.yml

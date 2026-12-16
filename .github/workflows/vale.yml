@@ -18,12 +18,14 @@ permissions:
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
+defaults:
+  run:
+    shell: sh
 jobs:
   vale:
     permissions:
       checks: write
       contents: read
-      pull-requests: write
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

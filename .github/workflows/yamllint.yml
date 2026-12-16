@@ -5,7 +5,11 @@ name: yamllint
 'on':
   push:
     branches: [master]
-    paths: &paths [.github/*.yml, .github/workflows/*.yml, cfg/*.yml]
+    paths: &paths
+      - .conform.yaml
+      - .github/*.yml
+      - .github/workflows/*.yml
+      - cfg/*.yml
   pull_request:
     paths: *paths
   workflow_dispatch:
@@ -25,6 +29,7 @@ jobs:
       - uses: ibiqlik/action-yamllint@v3.1.1
         with:
           file_or_dir: >
+            ./.conform.yaml
             ./.github/*.yml
             ./.github/workflows/*.yml
             ./cfg/*.yml

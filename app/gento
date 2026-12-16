@@ -8,7 +8,7 @@
 #
 # Uses local variables, does not follow sourced files, and has variables that
 # appear unused:
-#  shellcheck disable=SC2039,SC3043,SC1091,SC2034
+#  shellcheck disable=SC1091,SC2034,SC3043
 BASE_APP_USAGE="$(
 	cat <<-EOM 2>&1
 		  filename          TNF settings YAML file.
@@ -24,7 +24,7 @@ BASE_APP_USAGE="$(
 }
 readonly \
 	BASE_APP_USAGE \
-	BASE_APP_VERSION=0.9.20261207 \
+	BASE_APP_VERSION=0.9.20261216 \
 	BASE_MIN_VERSION=0.9.20240909
 . base.sh
 

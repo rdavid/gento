@@ -2,9 +2,6 @@
 # SPDX-FileCopyrightText: 2023-2026 David Rabkin
 # SPDX-License-Identifier: 0BSD
 #
-# Declares the shell, since the file has no shebang:
-#  shellcheck shell=sh
-#
 # Provides test configurations for dci-openshift-app-agent. Expects to be
 # sourced into the shell before the agent runs. Also requires the following
 # exported variables:
@@ -13,6 +10,9 @@
 #  	DCI_CLIENT_ID='' \
 #  	DCI_TEAM_NAME='' \
 #  	KUBECONFIG=''
+#
+# Declares the shell, since the file has no shebang:
+#  shellcheck shell=sh
 XDG_RUNTIME_DIR=/run/user/"$(id -u)"
 export \
 	DCI_CS_URL=https://api.distributed-ci.io \

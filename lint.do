@@ -23,9 +23,7 @@ redo-ifchange \
 	./Containerfile \
 	./*.toml \
 	./README.adoc
-readonly \
-	BASE_APP_VERSION=0.9.20261216 \
-	BASE_MIN_VERSION=0.9.20260707
+readonly BASE_APP_VERSION=0.9.20261216
 . base.sh
 cmd_runif actionlint
 for f in ./*.do ./app/* ./cfg/*.sh; do
